@@ -1,0 +1,8 @@
+{
+  "mae": 0.4265,
+  "mse": 0.3171,
+  "rmse": 0.5631,
+  "r2": 0.9931,
+  "architecture": "Input(13) -> Dense(64, relu) -> Dense(32, relu) -> Dense(16, relu) -> Output Dense(1)",
+  "num_test_samples": 500
+}
